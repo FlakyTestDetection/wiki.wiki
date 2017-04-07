@@ -8,7 +8,8 @@
 | [https://github.com/FlakyTestDetection/RxJava](https://github.com/FlakyTestDetection/RxJava) |  gradle | gradle |
 | [https://github.com/FlakyTestDetection/killbill](https://github.com/FlakyTestDetection/killbill/) | using TestNG  | not running mvn verify |
 | [https://github.com/FlakyTestDetection/bitcoinj](github.com/FlakyTestDetection/bitcoinj) | Missing Files: Error2  | |
-|  [https://github.com/FlakyTestDetection/zxing](github.com/FlakyTestDetection/zxing) | diffcov WARN: couldn't find surefire or failsafe on ZXing | |
+|  [https://github.com/FlakyTestDetection/zxing](github.com/FlakyTestDetection/zxing) | diffcov WARN: Some plugins are missing valid versions:(LATEST RELEASE SNAPSHOT are not allowed )
+|
 
 
 #Error2:
