@@ -9,6 +9,7 @@
 | [https://github.com/FlakyTestDetection/killbill](https://github.com/FlakyTestDetection/killbill/) | using TestNG  | not running mvn verify |
 | [https://github.com/FlakyTestDetection/bitcoinj](github.com/FlakyTestDetection/bitcoinj) | Missing Files: Error2  | |
 |  [https://github.com/FlakyTestDetection/zxing](github.com/FlakyTestDetection/zxing) |diffcov WARN: couldn't find surefire or failsafe on ZXing | diffcov WARN: Some plugins are missing valid versions:(LATEST RELEASE SNAPSHOT are not allowed ) |
+|  [https://github.com/FlakyTestDetection/rest-driver](github.com/FlakyTestDetection/rest-driver) |diffcov WARN: couldn't find surefire or failsafe on ZXing  , [WARNING] Tests found, but cov data not!|  |
 
 
 #Error2:
