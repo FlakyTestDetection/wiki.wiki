@@ -7,7 +7,6 @@
 | [https://github.com/FlakyTestDetection/raven-java.git](https://github.com/FlakyTestDetection/raven-java.git) |  using TestNG | Error1 |
 | [https://github.com/FlakyTestDetection/RxJava](https://github.com/FlakyTestDetection/RxJava) |  gradle | gradle |
 | [https://github.com/FlakyTestDetection/killbill](https://github.com/FlakyTestDetection/killbill/) | using TestNG  | not running mvn verify |
-
 | [https://github.com/FlakyTestDetection/bitcoinj](github.com/FlakyTestDetection/bitcoinj) | Missing Files: Error2  | |
 
 
