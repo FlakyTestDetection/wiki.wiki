@@ -11,6 +11,8 @@
 |  [https://github.com/FlakyTestDetection/zxing](github.com/FlakyTestDetection/zxing) |diffcov WARN: couldn't find surefire or failsafe on ZXing | diffcov WARN: Some plugins are missing valid versions:(LATEST RELEASE SNAPSHOT are not allowed ) |
 |  [https://github.com/FlakyTestDetection/rest-driver](github.com/FlakyTestDetection/rest-driver) |diffcov WARN: couldn't find surefire or failsafe on ZXing  , [WARNING] Tests found, but cov data not!|  |
 | [https://github.com/FlakyTestDetection/cloudhopper-smpp](github.com/FlakyTestDetection/cloudhopper-smpp) | works | |
+| [https://github.com/FlakyTestDetection/Duke](https://github.com/FlakyTestDetection/Duke) |works locally, low volume||
+
 
 #Error2:
 
