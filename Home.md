@@ -14,6 +14,9 @@
 | [https://github.com/FlakyTestDetection/Duke](https://github.com/FlakyTestDetection/Duke) |works locally, low volume||
 | [https://github.com/helun/Ektorp](https://github.com/helun/Ektorp) | locally works | wrong version  |
 | [https://github.com/FlakyTestDetection/graphhopper](https://github.com/FlakyTestDetection/graphhopper) |works locally||
+|[https://travis-ci.org/FlakyTestDetection/gson-fire](https://travis-ci.org/FlakyTestDetection/gson-fire)|WORKS LOCALLY| WORKS ON TRAVIS!| 
+
+
 #Error2:
 
 [INFO] TEST DIFFCOV ANALYSIS
