@@ -12,8 +12,8 @@
 |  [https://github.com/FlakyTestDetection/rest-driver](github.com/FlakyTestDetection/rest-driver) |diffcov WARN: couldn't find surefire or failsafe on ZXing  , [WARNING] Tests found, but cov data not!|  |
 | [https://github.com/FlakyTestDetection/cloudhopper-smpp](github.com/FlakyTestDetection/cloudhopper-smpp) | works | |
 | [https://github.com/FlakyTestDetection/Duke](https://github.com/FlakyTestDetection/Duke) |works locally, low volume||
-
-
+| [https://github.com/helun/Ektorp](https://github.com/helun/Ektorp) | locally works | wrong version  |
+| [https://github.com/FlakyTestDetection/graphhopper](https://github.com/FlakyTestDetection/graphhopper) |works locally||
 #Error2:
 
 [INFO] TEST DIFFCOV ANALYSIS
