@@ -8,7 +8,7 @@
 | [https://github.com/FlakyTestDetection/RxJava](https://github.com/FlakyTestDetection/RxJava) |  gradle | gradle |
 | [https://github.com/FlakyTestDetection/killbill](https://github.com/FlakyTestDetection/killbill/) | using TestNG  | not running mvn verify |
 | https://github.com/google/error-prone | OK (Jon Fixed)| OK (Jon Fixed)|
-| [https://github.com/FlakyTestDetection/bitcoinj](github.com/FlakyTestDetection/bitcoinj) | Missing Files: Error2  | |
+| [https://github.com/FlakyTestDetection/bitcoinj](github.com/FlakyTestDetection/bitcoinj) | OK (Jon Fixed) | OK (Jon Fixed)  |
 |  [https://github.com/FlakyTestDetection/zxing](github.com/FlakyTestDetection/zxing) |diffcov WARN: couldn't find surefire or failsafe on ZXing | diffcov WARN: Some plugins are missing valid versions:(LATEST RELEASE SNAPSHOT are not allowed ) |
 |  [https://github.com/FlakyTestDetection/rest-driver](github.com/FlakyTestDetection/rest-driver) |diffcov WARN: couldn't find surefire or failsafe on ZXing  , [WARNING] Tests found, but cov data not!|  |
 | [https://github.com/FlakyTestDetection/cloudhopper-smpp](github.com/FlakyTestDetection/cloudhopper-smpp) | works | |
