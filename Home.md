@@ -6,7 +6,7 @@
 |  [github.com/FlakyTestDetection/guice](https://github.com/FlakyTestDetection/guice) |  OK (Jon Fixed)  |  OK (Jon Fixed) |
 | [https://github.com/FlakyTestDetection/raven-java.git](https://github.com/FlakyTestDetection/raven-java.git) |  using TestNG | Error1 |
 | [https://github.com/FlakyTestDetection/RxJava](https://github.com/FlakyTestDetection/RxJava) |  gradle | gradle |
-| [https://github.com/FlakyTestDetection/killbill](https://github.com/FlakyTestDetection/killbill/) | TestNG  | TestNG |
+| [https://github.com/FlakyTestDetection/killbill](https://github.com/FlakyTestDetection/killbill/) | OK  | OK (Jon Fixed; Postgres build times out) |
 | https://github.com/google/error-prone | OK (Jon Fixed)| OK (Jon Fixed)|
 | [https://github.com/FlakyTestDetection/bitcoinj](github.com/FlakyTestDetection/bitcoinj) | OK (Jon Fixed) | OK (Jon Fixed)  |
 |  [https://github.com/FlakyTestDetection/zxing](github.com/FlakyTestDetection/zxing) |diffcov WARN: couldn't find surefire or failsafe on ZXing | diffcov WARN: Some plugins are missing valid versions:(LATEST RELEASE SNAPSHOT are not allowed ) |
